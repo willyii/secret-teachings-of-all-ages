@@ -19,6 +19,7 @@
 - [`timeline.md`](./timeline.md) — **西方神秘学历史总时间线**（随学习进度持续扩充）
 - [`glossary.md`](./glossary.md) — **中英对照核心术语词典**（积累英文原词与白话解释）
 - [`notes/`](./notes/) — **每讲精读笔记与对话沉淀**（按 `00-xxx.md` 编号存档）
+- [`AGENTS.md`](./AGENTS.md) & [`.agents/skills/prepare-lecture/`](./.agents/skills/prepare-lecture/SKILL.md) — **Agent 共读规则与 Swarm 备课工作流**（含背景衔接、课后反哺优化与私有画像隔离）
 
 ---
 

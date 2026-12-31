@@ -3,3 +3,7 @@
 *.swo
 .vscode/
 .idea/
+
+# Private learner profile & local scratch (never commit to public repo)
+.private/
+*.private.md
