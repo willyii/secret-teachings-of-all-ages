@@ -26,8 +26,8 @@
 
 ## 当前进度
 
-- **当前位置**：已完成 `00` 导论，准备进入 **`01` 古希腊秘仪：厄琉西斯、奥菲斯与狄俄尼索斯**
-- **已完成**：`1 / 27` 讲
+- **当前位置**：已完成 `00` 导论与 `01` 古希腊秘仪，准备进入 **`02` 古埃及神话与金字塔之谜**
+- **已完成**：`2 / 27` 讲
 - **下次继续**：打开 [`OUTLINE.md`](./OUTLINE.md)，直接说“继续下一讲”即可从上次停下的地方接着学。
 
 ---
@@ -37,3 +37,10 @@
 - [English Wikisource - The Secret Teachings of All Ages](https://en.wikisource.org/wiki/The_Secret_Teachings_of_All_Ages)
 - [Internet Sacred Text Archive](https://sacred-texts.com/eso/sta/)
 - [Internet Archive (1928 扫描版)](https://archive.org/)
+
+---
+
+## License
+
+- 本仓库原创中文笔记、大纲、图表与工作流规则采用 [MIT License](./LICENSE) 开源分享。
+- 所引用的 1928 年《古今秘密教义》原著文本、原版插图及古典文物实拍素材均属于 **Public Domain（公有领域）**。
