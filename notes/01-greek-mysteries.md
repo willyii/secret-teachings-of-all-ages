@@ -16,6 +16,11 @@
 
 ### 本讲思想史暗线导航
 
+![古希腊秘仪源流与思想史暗线导航](./assets/diagrams/01-greek-mysteries-flow.png)
+
+<details>
+<summary>查看 / 编辑 Mermaid 源码</summary>
+
 ```mermaid
 flowchart LR
     A["迈锡尼农耕底座\n(约前1500)\n种子死而复生"] --> B["厄琉西斯秘仪\n(前6世纪–公元396)\n沉浸式克服死亡剧场"]
@@ -33,6 +38,8 @@ flowchart LR
     style F fill:#5b21b6,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
     style G fill:#831843,stroke:#f9a8d4,stroke-width:2px,color:#ffffff
 ```
+
+</details>
 
 ### 零基础防迷路卡：希腊神名 vs. 罗马神名对照
 
@@ -216,6 +223,11 @@ flowchart LR
 
 奥菲斯派扔进希腊思想界一颗观念核弹：**“肉体（*soma*）是灵魂的牢笼/坟墓（*sema*）”**（柏拉图在《克拉底鲁篇》里白纸黑字注明，这套说法正来自奥菲斯派！）。紧接着，一条横跨两千年的三级思想接力就此启动：
 
+![奥菲斯“肉体即牢笼”三级思想接力图](./assets/diagrams/01-orphic-soul-lineage.png)
+
+<details>
+<summary>查看 / 编辑 Mermaid 源码</summary>
+
 ```mermaid
 flowchart TB
     O["奥菲斯修行网络 (前6–前5世纪)\n核心代码: 肉体是牢笼(soma-sema)\n灵魂不朽·轮回净化·记忆之泉"] --> P1["毕达哥拉斯学派 (前6世纪)\n吸收灵魂轮回与素食洁净\n嫁接数学与天球几何"]
@@ -230,6 +242,8 @@ flowchart TB
     style C1 fill:#334155,stroke:#94a3b8,stroke-width:2px,color:#ffffff
     style C2 fill:#5b21b6,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
 ```
+
+</details>
 
 你看！哪怕今天普通西方人挂在嘴边的“灵魂不朽、肉体只是臭皮囊、好人死后升天”，它的最早思想基因之一，竟然就埋在这些公元前 5 世纪被塞进坟墓的奥菲斯金箔里！
 

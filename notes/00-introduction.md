@@ -22,6 +22,11 @@
 
 主流历史课本通常把西方思想史讲成**“宗教 vs. 科学”**的二人转，但真实的历史其实是一张**三脚架**——除了摆在明面上的正统基督教神学和现代理性科学，中间始终藏着一条若隐若现、却不断向两边输血的第三条暗线：**西方神秘学（Western Esotericism）**。
 
+![西方文明思想史的三脚架](./assets/diagrams/00-western-tripod.png)
+
+<details>
+<summary>查看 / 编辑 Mermaid 源码</summary>
+
 ```mermaid
 flowchart TB
     subgraph Tripod["西方文明思想史的三脚架"]
@@ -36,6 +41,8 @@ flowchart TB
 
     style E fill:#5b21b6,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
 ```
+
+</details>
 
 ### 零基础背景速补：西方历史六大时代（只讲跟神秘学有关的）
 
@@ -216,6 +223,11 @@ flowchart TB
 
 如果你还怀疑“研究神秘学史是不是在看一堆怪力乱神”，下面这 **3 个 100% 经过严格史学证实的真实案例**，会彻底颠覆你对西方科学与文明史的固有印象：
 
+![思想史暗线：从美第奇抢译赫尔墨斯到牛顿万有引力](./assets/diagrams/00-hidden-thread-science.png)
+
+<details>
+<summary>查看 / 编辑 Mermaid 源码</summary>
+
 ```mermaid
 flowchart LR
     A["1463 佛罗伦萨\n美第奇叫停译柏拉图\n抢译《赫尔墨斯文集》"] -->|"引爆文艺复兴\n解放对人与自然的探索"| B["1596–1619 德国\n开普勒追寻毕达哥拉斯\n“天球音乐”"]
@@ -227,6 +239,8 @@ flowchart LR
     style C fill:#9a3412,stroke:#fdba74,stroke-width:2px,color:#ffffff
     style D fill:#1e40af,stroke:#93c5fd,stroke-width:2px,color:#ffffff
 ```
+
+</details>
 
 1. **现场一｜1463 年佛罗伦萨：为了译“埃及魔法书”，叫停了柏拉图**
    文艺复兴头号金主科西莫·德·美第奇（Cosimo de' Medici）正出钱让顶尖学者菲奇诺（Marsilio Ficino）把柏拉图全集翻译成拉丁文。某天，一名特工从马其顿带回了一卷古老的希腊文手稿——《赫尔墨斯文集》（*Corpus Hermeticum*）。重病在床的科西莫立刻下令：**“先停下柏拉图！马上给我把赫尔墨斯翻出来，我死前必须看到它！”**

@@ -7,6 +7,11 @@
 
 ## 一、一眼看懂：两千年流派演变地图（按真实年代）
 
+![两千年西方神秘学流派演变地图](./notes/assets/diagrams/cheatsheet-schools-map.png)
+
+<details>
+<summary>查看 / 编辑 Mermaid 源码</summary>
+
 ```mermaid
 flowchart TB
     R0["0. 两大源头母体：古埃及 & 古巴比伦(迦勒底)\n前3000–前539｜尼罗河 & 两河流域\n冥界重生神话·60进制·黄道十二宫·占星术"] --> A["1. 上古秘仪 Ancient Mysteries\n前1500–前400｜古希腊\n秘密入教剧场·生死重生体验"]
@@ -37,6 +42,8 @@ flowchart TB
     style I fill:#5b21b6,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
     style J fill:#831843,stroke:#f9a8d4,stroke-width:2px,color:#ffffff
 ```
+
+</details>
 
 ---
 
