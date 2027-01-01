@@ -7,17 +7,18 @@
 
 ## 当前断点（Resume Pointer）
 
-- **下一讲**：`00` 导论：霍尔是谁？什么是“秘密教义”？
-- **总进度**：`0 / 27`
+- **下一讲**：`01` 古希腊秘仪：厄琉西斯、奥菲斯与狄俄尼索斯
+- **总进度**：`1 / 27`
+- **随时翻查**：[西方神秘学核心流派与时代速查表（CHEATSHEET.md）](./CHEATSHEET.md)
 
 ---
 
 ## 序幕｜地图与阅读指南
 
-- [ ] **00 · 导论：霍尔是谁？什么是“秘密教义”？**
+- [x] **00 · 导论：霍尔是谁？什么是“秘密教义”？**
   - 对应原书：*Preface*、*Introduction*
   - 核心看点：1928 年这本书的诞生背景；什么是西方语境下的 Esotericism / Occultism / Perennial Philosophy（常青哲学）；全书知识地图总览。
-  - 笔记存档：`notes/00-introduction.md`（待生成）
+  - 笔记存档：[notes/00-introduction.md](./notes/00-introduction.md)（已完成并融入课后 FAQ）
 
 ---
 
