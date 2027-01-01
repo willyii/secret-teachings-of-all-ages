@@ -33,7 +33,7 @@ flowchart TB
     E <-->|"文艺复兴同源共生\n(开普勒/牛顿/培根)\n启蒙后分道扬镳"| S
     R <-->|"长期博弈与拉锯"| S
 
-    style E fill:#f9f0ff,stroke:#722ed1,stroke-width:2px
+    style E fill:#5b21b6,stroke:#c4b5fd,stroke-width:2px,color:#ffffff
 ```
 
 ### 零基础背景速补：西方历史六大时代（只讲跟神秘学有关的）
@@ -221,10 +221,10 @@ flowchart LR
     B -->|"在音乐比例推演中\n撞出行星运动第三定律"| C["17世纪晚期 英国\n牛顿深耕百万字炼金术\n“隐秘交感”"]
     C -->|"敢于突破机械碰撞论\n提出跨真空的万有引力"| D["现代物理学基石\n成型"]
 
-    style A fill:#fff7e6,stroke:#fa8c16
-    style B fill:#fff7e6,stroke:#fa8c16
-    style C fill:#fff7e6,stroke:#fa8c16
-    style D fill:#e6f7ff,stroke:#1890ff,stroke-width:2px
+    style A fill:#9a3412,stroke:#fdba74,stroke-width:2px,color:#ffffff
+    style B fill:#9a3412,stroke:#fdba74,stroke-width:2px,color:#ffffff
+    style C fill:#9a3412,stroke:#fdba74,stroke-width:2px,color:#ffffff
+    style D fill:#1e40af,stroke:#93c5fd,stroke-width:2px,color:#ffffff
 ```
 
 1. **现场一｜1463 年佛罗伦萨：为了译“埃及魔法书”，叫停了柏拉图**
